@@ -10,3 +10,5 @@ yarn-error.log*
 .pnpm-store
 dist
 target
+pnpm-lock.yaml
+pnpm-workspace.yaml
